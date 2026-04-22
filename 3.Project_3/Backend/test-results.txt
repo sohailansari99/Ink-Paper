@@ -1,0 +1,13 @@
+🚀 Starting Automated API Tests (Postman equivalent)
+
+✅ [PASS] POST /auth/register
+✅ [PASS] POST /auth/login
+✅ [PASS] GET /products
+✅ [PASS] POST /cart/add
+✅ [PASS] GET /cart
+❌ [FAIL] PUT /cart/update -> HTTP 404
+✅ [PASS] POST /cart/remove
+❌ [FAIL] POST /products/69d2c0702cb00a66aa21ed82/reviews -> HTTP 404
+❌ [FAIL] GET /products/reviews/recent -> HTTP 404
+
+🏁 Test Execution Complete.
